@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --neutral-900: hsl(227, 75%, 14%);
+  --neutral-800: hsl(226, 25%, 17%);
+  --neutral-700: hsl(225, 23%, 24%);
+  --neutral-600: hsl(226, 11%, 37%);
+  --neutral-300: hsl(0, 0%, 78%);
+  --neutral-200: hsl(217, 61%, 90%);
+  --neutral-100: hsl(0, 0%, 93%);
+  --neutral-0: hsl(200, 60%, 99%);
+  --btn-theme-bg: var(--neutral-700);
+
+  --red-400: hsl(3, 86%, 64%);
+  --red-500: hsl(3, 71%, 56%);
+  --red-700: hsl(3, 77%, 44%);
+
+  --gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+
+  --ff-html: "Noto Sans", sans-serif;
+}
+
+[data-theme="dark"] {
+  --neutral-900: hsl(227, 75%, 14%);
+  --neutral-800: hsl(226, 25%, 17%);
+  --neutral-700: hsl(225, 23%, 24%);
+  --neutral-600: hsl(226, 11%, 37%);
+  --neutral-300: hsl(0, 0%, 78%);
+  --neutral-200: hsl(217, 61%, 90%);
+  --neutral-100: hsl(0, 0%, 93%);
+  --neutral-0: hsl(200, 60%, 99%);
+  --btn-theme-bg: var(--neutral-700);
+
+  --red-400: hsl(3, 86%, 64%);
+  --red-500: hsl(3, 71%, 56%);
+  --red-700: hsl(3, 77%, 44%);
+
+  --gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
+
+[data-theme="light"] {
+  --neutral-900: hsl(0, 0%, 93%);
+  --neutral-800: hsl(200, 60%, 99%);
+  --neutral-700: var(--neutral-800);
+  --neutral-600: hsl(0, 0%, 78%);
+  --neutral-300: hsl(226, 11%, 37%);
+  --neutral-200: hsl(225, 23%, 24%);
+  --neutral-100: hsl(226, 25%, 17%);
+  --neutral-0: hsl(227, 75%, 14%);
+  --btn-theme-bg: var(--neutral-900);
+
+  --red-400: hsl(3, 86%, 64%);
+  --red-500: hsl(3, 71%, 56%);
+  --red-700: hsl(3, 77%, 44%);
+
+  --gradient: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  font-family: var(--ff-html);
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  background: var(--gradient);
+  color: var(--neutral-0);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: currentColor;
+}
+
+button {
+  background: transparent;
+  font-family: inherit;
+  border: none;
+  outline: none;
+  color: currentColor;
+  cursor: pointer;
+}
+
+/* Utility classes */
+.wrapper {
+  --width: 1280px;
+  --padding: 2rem;
+
+  width: min(var(--width), 100% - var(--padding) * 2);
+  margin-inline: auto;
+}
+
+@media (width <= 520px) {
+  .wrapper {
+    --padding: 1rem;
+  }
+}
